@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title> Arithmetic Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calc-container">
+        <form class="calc-card">
+            <h1 class="calc-title">DIGITAL CALCULATOR</h1>
+            
+            <div class="input-group">
+                <label for="1st_num"><b>First Digit</b></label>
+                <input type="number" id="1st_num" placeholder="0">
+            </div>
+
+            <div class="input-group">
+                <label for="2nd_num"><b>Second Digit</b></label>
+                <input type="number" id="2nd_num" placeholder="0">
+            </div>
+
+            <div class="btn-grid">
+                <button onclick="calculate('add')" type="button" class="btn btn-add">Addition</button>
+                <button onclick="calculate('sub')" type="button" class="btn btn-sub">Subraction</button>
+                <button onclick="calculate('multi')" type="button" class="btn btn-multi">Multiplication</button>
+                <button onclick="calculate('divi')" type="button" class="btn btn-divi">Division</button>
+            </div>
+
+            <div class="result-box">
+                <span>Result:</span>
+                <h3 id="ans">--</h3>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
